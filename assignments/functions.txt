@@ -1,0 +1,39 @@
+
+
+Write a function to print Hello Tester.
+
+
+
+Write a function to add two numbers.
+
+
+
+Write a function to subtract two numbers.
+
+
+
+Write a function to multiply two numbers.
+
+
+
+Write a function to divide two numbers.
+
+
+
+Write a function to check whether a number is even or odd.
+
+
+
+Write a function to check whether a number is positive, negative, or zero.
+
+
+
+Write a function to find the square of a number.
+
+
+
+Write a function to find the largest of two numbers.
+
+
+
+Write a function to check whether a person is eligible to vote (age >= 18).
