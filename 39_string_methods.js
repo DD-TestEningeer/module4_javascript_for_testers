@@ -25,10 +25,38 @@ let myString = "ABCDE";
   let str = myString.replaceAll("ABCDE", "DD");
     console.log(str);
 
-
-
 // split()
+
+let str2 = "Welcome to Javascript for testers";
+
+let strArray = str2.split(" ");
+console.log(strArray);
+
+
 // toLowerCase()
+
+let str3 = "ABCDE";
+console.log(str3.toLowerCase());
+
+
 // toUpperCase()
-// trim()
+console.log(str3.toUpperCase());
+
+// trim() - to remove the space from start or end
+
+let str4 = "     Welcome To the Team!!       ";
+
+console.log(str4.length);
+
+let str5 = str4.trim();
+console.log(str5.length);
+
+
+
 // includes()
+
+let str6 = "abcdefghijklmnopqrstuvwxyz";
+
+let flag = str6.includes("abcqqq");
+
+console.log(flag);
